@@ -1,0 +1,25 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Platform signing secrets
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+ios/Runner/*.mobileprovision
+ios/Runner/*.p12
+
+# OS
+.DS_Store
+Thumbs.db
