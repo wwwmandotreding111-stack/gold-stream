@@ -1,5 +1,12 @@
 # GOLD STREAM implementation roadmap
 
+## Current platform scope
+- [ ] Android phones and tablets — first priority.
+- [ ] Android TV / Google TV — second priority.
+- [ ] Samsung Tizen — separate TV client and store submission.
+- [ ] LG webOS — separate TV client and store submission.
+- [x] iOS deferred; excluded from the current development phase.
+
 ## Phase 1 — Client foundation
 - [x] Flutter project manifest and initial Arabic RTL interface.
 - [x] Black-and-gold theme.
@@ -23,16 +30,16 @@
 - [ ] In-app update prompt and mandatory-update policy where platform rules allow.
 
 ## Phase 4 — Monetization
-- [ ] Google Mobile Ads SDK on supported mobile app placements only.
+- [ ] Google Mobile Ads SDK on supported Android mobile placements only.
 - [ ] Consent and privacy disclosures, ad frequency controls, and test ad units.
 - [ ] Review TV platform advertising rules separately; do not assume mobile ad SDKs work on TV.
 
 ## Phase 5 — Platform releases
-- [ ] Android phone/tablet package.
+- [ ] Android phone/tablet package and device testing.
 - [ ] Android TV / Google TV build with D-pad navigation and TV playback validation.
-- [ ] iOS package and App Store submission.
 - [ ] Samsung Tizen package and Samsung Seller Office validation.
 - [ ] LG webOS package and LG Seller Lounge validation.
+- [ ] iOS is deferred; no iOS build or App Store work in this phase.
 
 ## Release blockers
 - No installable binary is produced by this repository commit alone.
